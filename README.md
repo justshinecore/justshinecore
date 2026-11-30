@@ -1,16 +1,13 @@
-## Hi there 👋
+## hi, justshinecore here 👋
 
-<!--
-**justshinecore/justshinecore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building responsive web interfaces with TypeScript & React. Curious about design systems. Based in Indonesia.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on design systems
+- ⚡ Fun fact: I debug faster with music on
+- 🚀 Interested in accessible UI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=justshinecore&hide_border=true&theme=dracula" alt="Commit streak" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=justshinecore&hide_border=true&theme=github" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/TailwindCSS-e3b341?style=for-the-badge&logoColor=white" alt="TailwindCSS" /> <img src="https://img.shields.io/badge/React-e3b341?style=for-the-badge&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Next.js-e3b341?style=for-the-badge&logoColor=white" alt="Next.js" />
